@@ -19,19 +19,19 @@ If this project helps your prep, consider giving it a star on GitHub.
 
 Only what matters for coding interviews: company-wise LeetCode questions with `#`, `Question`, `Level`, `Frequency`, `Topics`, and direct `Solve` links.
 
-| Company | Questions | Last 3 months | Route |
-| :--- | :---: | :---: | :--- |
-| **All companies** | **16,325** | — | `/` |
-| Google | 2,289 | 334 | `/companies/google` |
-| Amazon | 2,020 | 324 | `/companies/amazon` |
-| Meta | 1,373 | 98 | `/companies/meta` |
-| Microsoft | 1,345 | 157 | `/companies/microsoft` |
-| Bloomberg | 1,202 | 84 | `/companies/bloomberg` |
-| Uber | 326 | 8 | `/companies/uber` |
-| TikTok | 278 | 10 | `/companies/tiktok` |
-| Apple | 277 | 15 | `/companies/apple` |
-| Oracle | 271 | 9 | `/companies/oracle` |
-| Infosys | 270 | 16 | `/companies/infosys` |
+| Company | Questions | Website |
+| :--- | :--- | :--- |
+| **Company-wise questions for 423 companies** | 16,325 LeetCode questions ranked by frequency, with recent ones flagged | [Browse →](https://company-wise-dsa-sheet.vercel.app/) |
+| Google | 2,289 questions (334 in last 3 months) | [Open →](https://company-wise-dsa-sheet.vercel.app/companies/google) |
+| Amazon | 2,020 questions (324 in last 3 months) | [Open →](https://company-wise-dsa-sheet.vercel.app/companies/amazon) |
+| Meta | 1,373 questions (98 in last 3 months) | [Open →](https://company-wise-dsa-sheet.vercel.app/companies/meta) |
+| Microsoft | 1,345 questions (157 in last 3 months) | [Open →](https://company-wise-dsa-sheet.vercel.app/companies/microsoft) |
+| Bloomberg | 1,202 questions (84 in last 3 months) | [Open →](https://company-wise-dsa-sheet.vercel.app/companies/bloomberg) |
+| Uber | 326 questions (8 in last 3 months) | [Open →](https://company-wise-dsa-sheet.vercel.app/companies/uber) |
+| TikTok | 278 questions (10 in last 3 months) | [Open →](https://company-wise-dsa-sheet.vercel.app/companies/tiktok) |
+| Apple | 277 questions (15 in last 3 months) | [Open →](https://company-wise-dsa-sheet.vercel.app/companies/apple) |
+| Oracle | 271 questions (9 in last 3 months) | [Open →](https://company-wise-dsa-sheet.vercel.app/companies/oracle) |
+| Infosys | 270 questions (16 in last 3 months) | [Open →](https://company-wise-dsa-sheet.vercel.app/companies/infosys) |
 
 Data sourced from [`liquidslr/leetcode-company-wise-problems`](https://github.com/liquidslr/leetcode-company-wise-problems) (community-reported).
 
