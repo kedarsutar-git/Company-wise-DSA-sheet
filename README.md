@@ -114,6 +114,6 @@ Found a broken link, UI glitch, or want to suggest an improvement? Open an issue
 
 ## Author
 
-Built by **YOUR_NAME** ([kedarsutar-git](https://github.com/kedarsutar-git)).
+Built by **Kedar Sutar** ([kedarsutar-git](https://github.com/kedarsutar-git)).
 Data from [`liquidslr/leetcode-company-wise-problems`](https://github.com/liquidslr/leetcode-company-wise-problems).
 If this repo helped you prepare, a ★ star means a lot.
