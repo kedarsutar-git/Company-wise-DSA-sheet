@@ -9,7 +9,6 @@
 [![Unique](https://img.shields.io/badge/UNIQUE-3,393-c6ff3d?style=for-the-badge&labelColor=0b0b0b)](./src/data/companies-index.json)
 [![Next.js](https://img.shields.io/badge/NEXT.JS-16-c6ff3d?style=for-the-badge&labelColor=0b0b0b)](https://nextjs.org)
 
-### [Open live site →](https://YOUR_VERCEL_URL.vercel.app)
 
 Free and open source · **423 companies** · **16,325 question entries** · **3,393 unique LeetCode problems** · Updated **2026-12-29**.
 If this project helps your prep, consider giving it a star on GitHub.
@@ -115,6 +114,6 @@ Found a broken link, UI glitch, or want to suggest an improvement? Open an issue
 
 ## Author
 
-Built by **YOUR_NAME** ([@YOUR_GITHUB_USERNAME](https://github.com/YOUR_GITHUB_USERNAME)).
-Inspired by [`nishant-Tiwari24/company-wise-dsa`](https://github.com/nishant-Tiwari24/company-wise-dsa) · Data from [`liquidslr/leetcode-company-wise-problems`](https://github.com/liquidslr/leetcode-company-wise-problems).
+Built by **YOUR_NAME** ([@YOUR_GITHUB_USERNAME](https://github.com/kedarsutar-git)).
+Data from [`liquidslr/leetcode-company-wise-problems`](https://github.com/liquidslr/leetcode-company-wise-problems).
 If this repo helped you prepare, a ★ star means a lot.
